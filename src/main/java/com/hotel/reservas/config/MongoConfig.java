@@ -10,8 +10,8 @@ import org.springframework.data.mongodb.repository.config.EnableMongoRepositorie
 @Configuration
 @EnableMongoRepositories(basePackages = "com.hotel.reservas.repository")
 public class MongoConfig {
-    
-    // Espacio preparado para futuros custom converters, beans de MongoClient 
+
+    // Espacio preparado para futuros custom converters, beans de MongoClient
     // o habilitar @EnableMongoAuditing si se requiere en el futuro.
-    
+
 }

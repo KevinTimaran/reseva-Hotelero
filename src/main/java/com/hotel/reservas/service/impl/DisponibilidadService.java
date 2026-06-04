@@ -8,7 +8,6 @@ import com.hotel.reservas.service.interfaces.IDisponibilidadService;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 
 /**
@@ -30,12 +29,13 @@ public class DisponibilidadService implements IDisponibilidadService {
     public List<HabitacionResponseDTO> consultarDisponibilidad() {
         /* RF004 - Consultar disponibilidad de habitaciones */
         List<Habitacion> habitaciones = habitacionRepository.findAll();
-        
+
         List<HabitacionResponseDTO> responseList = new ArrayList<>();
         for (Habitacion h : habitaciones) {
-            responseList.add(new HabitacionResponseDTO(h.getId(), h.getNumero(), h.getTipo(), h.getCapacidad(), h.getPrecioNoche(), h.getEstado()));
+            responseList.add(new HabitacionResponseDTO(h.getId(), h.getNumero(), h.getTipo(), h.getCapacidad(),
+                    h.getPrecioNoche(), h.getEstado()));
         }
-        
+
         return responseList;
     }
 }
